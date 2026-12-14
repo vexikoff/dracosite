@@ -1,0 +1,170 @@
+.t1 {
+    .row {
+        img {
+            height: 512px;
+            width: auto;
+        }
+    }
+}
+
+@media (max-width: 1024px) {
+    header {
+        nav {
+            ul {
+                gap: 8px;
+            }
+            a {
+                padding: 4px 8px;
+                font-size: 14px;
+            }
+        }
+    }
+
+    main {
+        .t1 {
+            h1 {
+                font-size: 28px;
+                text-align: center;
+                padding: 0 16px;
+            }
+
+            h2 {
+                font-size: 22px;
+                text-align: center;
+                padding: 0 16px;
+            }
+
+            .pan {
+                font-size: 14px;
+                padding: 8px 10px;
+                max-width: 320px;
+
+                .name {
+                    font-size: 18px;
+                }
+
+                .price {
+                    font-size: 16px;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 0 6px;
+
+        img {
+            height: 24px;
+        }
+
+        nav {
+            ul {
+                gap: 6px;
+            }
+            a {
+                padding: 4px 6px;
+                font-size: 13px;
+            }
+        }
+    }
+
+    main {
+        .t1 {
+            h1 {
+                font-size: 22px;
+                padding: 0 12px;
+            }
+
+            h2 {
+                font-size: 18px;
+                padding: 0 12px;
+            }
+
+            .row {
+                flex-wrap: wrap;
+                justify-content: center;
+                width: 100%;
+                padding: 0 12px;
+
+                img {
+                    height: auto;
+                    width: 100%;
+                }
+            }
+
+            .pan {
+                width: 100%;
+                max-width: 420px;
+                font-size: 13px;
+
+                .name {
+                    font-size: 16px;
+                }
+
+                .price {
+                    font-size: 14px;
+                }
+            }
+
+            a {
+                padding: 8px 24px;
+                font-size: 14px;
+            }
+        }
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 8px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        nav {
+            ul {
+                gap: 4px;
+            }
+            a {
+                padding: 4px 4px;
+                font-size: 12px;
+            }
+        }
+    }
+
+    main {
+        .t1 {
+            h1 {
+                font-size: 18px;
+            }
+
+            h2 {
+                font-size: 16px;
+            }
+
+            .pan {
+                font-size: 12px;
+
+                .name {
+                    font-size: 14px;
+                }
+
+                .price {
+                    font-size: 13px;
+                }
+            }
+
+            a {
+                padding: 8px 16px;
+                font-size: 13px;
+            }
+        }
+    }
+
+    footer {
+        font-size: 11px;
+    }
+}

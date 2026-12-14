@@ -15,18 +15,35 @@ body {
 }
 
 header {
-    background-color: #0d0e16e5;
+    background-color: #0d0e16b6;
     display: flex;
     position: sticky;
     top: 0;
     z-index: 5;
-    backdrop-filter: blur(8px);
+    backdrop-filter: blur(6px);
     flex-direction: row;
     align-items: center;
     height: 48px;
     padding: 0 8px;
+    perspective: 400px;
+    * {
+        transform-style: preserve-3d;
+    }
     img {
         height: 28px;
+    }
+    .mainx {
+        cursor: pointer;
+        transform: scale(1) rotateX(0deg);
+        transition: cubic-bezier(.32, .72, 0, 1) 0.12s all;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+
+        &:active {
+            transform: scale(0.96) rotateX(2deg);
+        }
     }
     nav {
         margin: 0 auto;
@@ -43,13 +60,29 @@ header {
             color: inherit;
             padding: 4px 12px;
             background-color: #384ce7;
+            border-radius: 4px;
+            corner-shape: superellipse(-infinity);
+
+            box-shadow: inset 0 -2px 0 2px rgba(0, 0, 0, 0.25);
+
+            transform: scale(1) rotateX(4deg);
+            transition: cubic-bezier(.32, .72, 0, 1) 0.12s all;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+
+            &:active {
+                transform: scale(0.96) rotateX(8deg);
+                box-shadow: inset 0 -4px 0 4px rgba(0, 0, 0, 0.25);
+            }
 
             &::after {
                 content: "";
                 position: absolute;
-                left: 0;
+                left: 4px;
+                right: 4px;
                 bottom: 0;
-                width: 100%;
                 height: 2px;
                 background-color: #ffffff;
                 transform: scaleX(0);
@@ -60,7 +93,7 @@ header {
             &:hover,
             &:focus-visible {
                 &::after {
-                    transform: scaleX(1);
+                    transform: scaleX(1.0);
                 }
             }
         }
@@ -70,6 +103,9 @@ header {
 main {
     z-index: 4;
     .t1 {
+        * {
+            transform-style: preserve-3d;
+        }
         position: relative;
         .bg {
             display: flex;
@@ -103,6 +139,7 @@ main {
         justify-content: center;
         align-items: center;
         height: calc(100vh - 48px);
+        perspective: 400px;
 
         h1 {
             margin-bottom: 12px;
@@ -118,11 +155,13 @@ main {
             display: flex;
             flex-direction: column;
             gap: 2px;
-            padding: 10px 12px;
+            padding: 12px 12px;
             font-size: 16px;
             background-color: #384ce752;
             backdrop-filter: blur(12px);
             max-width: 384px;
+            border-radius: 6px;
+            corner-shape: superellipse(-infinity);
 
             .name {
                 font-size: 20px;
@@ -152,6 +191,22 @@ main {
             padding: 8px 32px;
             background-color: #384ce7;
             font-size: 16px;
+            border-radius: 4px;
+            corner-shape: superellipse(-infinity);
+
+            box-shadow: inset 0 -2px 0 2px rgba(0, 0, 0, 0.25);
+
+            transform: scale(1) rotateX(4deg);
+            transition: cubic-bezier(.32, .72, 0, 1) 0.12s all;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+
+            &:active {
+                transform: scale(0.96) rotateX(24deg);
+                box-shadow: inset 0 -4px 0 4px rgba(0, 0, 0, 0.25);
+            }
 
             &.non {
                 background-color: #1d287a81;
@@ -161,9 +216,9 @@ main {
             &::after {
                 content: "";
                 position: absolute;
-                left: 0;
+                left: 4px;
+                right: 4px;
                 bottom: 0;
-                width: 100%;
                 height: 2px;
                 background-color: #ffffff;
                 transform: scaleX(0);

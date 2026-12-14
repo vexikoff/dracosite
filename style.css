@@ -64,7 +64,7 @@ header nav a {
   border-radius: 4px;
   corner-shape: superellipse(-infinity);
   box-shadow: inset 0 -2px 0 2px rgba(0, 0, 0, 0.25);
-  transform: scale(1) rotateX(4deg);
+  transform: scale(1) rotateX(4deg) translateZ(10);
   transition: cubic-bezier(0.32, 0.72, 0, 1) 0.12s all;
   display: flex;
   flex-direction: row;
@@ -72,7 +72,7 @@ header nav a {
   justify-content: center;
 }
 header nav a:active {
-  transform: scale(0.96) rotateX(8deg);
+  transform: scale(0.96) rotateX(8deg) translateZ(10);
   box-shadow: inset 0 -4px 0 4px rgba(0, 0, 0, 0.25);
 }
 header nav a::after {
@@ -183,7 +183,7 @@ main .t1 a {
   border-radius: 4px;
   corner-shape: superellipse(-infinity);
   box-shadow: inset 0 -2px 0 2px rgba(0, 0, 0, 0.25);
-  transform: scale(1) rotateX(4deg);
+  transform: scale(1) rotateX(4deg) translateZ(10);
   transition: cubic-bezier(0.32, 0.72, 0, 1) 0.12s all;
   display: flex;
   flex-direction: row;
@@ -191,7 +191,7 @@ main .t1 a {
   justify-content: center;
 }
 main .t1 a:active {
-  transform: scale(0.96) rotateX(24deg);
+  transform: scale(0.96) rotateX(24deg) translateZ(10);
   box-shadow: inset 0 -4px 0 4px rgba(0, 0, 0, 0.25);
 }
 main .t1 a.non {
